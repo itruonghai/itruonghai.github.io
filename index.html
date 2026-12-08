@@ -100,6 +100,7 @@
         .news-detail { display: block; margin-top: .2rem; color: var(--text-muted); font-size: .86rem; }
         #featured-publications .projects-grid { margin-top: 1rem; }
         #featured-publications .paper-card { min-width: min(350px, 82vw); }
+        #featured-publications .order-card,
         #featured-publications .omr-card { width: min(480px, 85vw); min-width: min(480px, 85vw); max-width: 480px; height: auto; align-self: flex-start; }
         #featured-publications .paper-card-image { height: 200px; aspect-ratio: auto; background: #fff; }
         #featured-publications .paper-card-image img { object-fit: contain; object-position: center; }
@@ -227,6 +228,21 @@
 
                 <div class="projects-grid" id="projectsCarousel">
 
+                    <div class="paper-card order-card">
+                        <div class="paper-card-image">
+                            <div class="badge">arXiv 2026</div>
+                            <img src="https://farsightlab.github.io/ORDER/assets/figures/teaser.png" alt="ORDER uses relative temporal position within instructional videos to post-train visual encoders for procedural understanding" loading="lazy">
+                        </div>
+                        <div class="paper-card-text">
+                            <div class="paper-card-top">
+                                <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="paper-card-title">The Clock Is the Label: Learning Procedural Representations from Instructional Video</a>
+                                <p class="paper-card-authors">Luigi Seminara<sup>*</sup>, <strong>Hai Nguyen-Truong</strong><sup>*</sup>, Antonino Furnari, Lorenzo Torresani <span style="opacity: .75; font-size: .85em;">(* equal contribution)</span></p>
+                            </div>
+                            <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="paper-card-btn"><i class="fas fa-globe" aria-hidden="true"></i> Project Page</a>
+                            <p class="paper-card-desc">ORDER post-trains pretrained visual encoders for procedural understanding using only the relative temporal position of each window within an instructional video—without step names, labels, or boundaries. This simple clock-based signal substantially boosts zero-shot step retrieval, online action segmentation, and zero-shot plan selection.</p>
+                        </div>
+                    </div>
+
                     <div class="paper-card">
                         <div class="paper-card-image">
                             <div class="badge">NeurIPS 2026</div>
@@ -326,6 +342,8 @@
                 <h2>Latest news<span class="hero-period">.</span></h2>
             </div>
             <ul class="news-list">
+                <li><time datetime="2026-12">12.2026</time><span class="news-icon" aria-hidden="true">🎤</span><p>Gave an <strong class="news-award">Oral Presentation</strong> on <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">TrajPilot</a> at the <a href="https://necv2026.github.io/" target="_blank" rel="noopener noreferrer">New England Computer Vision (NECV) Workshop 2026</a>.</p></li>
+                <li><time datetime="2026-12">12.2026</time><span class="news-icon" aria-hidden="true">📄</span><p>Released our new preprint <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer">ORDER</a> (<a href="https://arxiv.org/abs/2612.04679" target="_blank" rel="noopener noreferrer">arXiv</a>), learning procedural video representations using only relative time as supervision.</p></li>
                 <li><time datetime="2026-10">10.2026</time><span class="news-icon" aria-hidden="true">🏅</span><p>Recognized as a <strong class="news-award">Top Reviewer</strong> at NeurIPS 2026. See you in Atlanta!</p></li>
                 <li><time datetime="2026-09">09.2026</time><span class="news-icon" aria-hidden="true">📄</span><p><a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">TrajPilot</a> accepted at NeurIPS 2026. Our work uses predicted camera trajectories to anticipate actions from first-person video.</p></li>
                 <li><time datetime="2026-09">09.2026</time><span class="news-icon" aria-hidden="true">🎓</span><p>Started my PhD at Northeastern University.</p></li>
