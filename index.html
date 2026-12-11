@@ -12,18 +12,18 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hai Nguyen-Truong | Homepage</title>
-    <meta name="description" content="Hai Nguyen-Truong is a PhD student at Northeastern University researching world models, planning, anticipation, and action understanding.">
-    <link rel="canonical" href="https://itruonghai.github.io/">
+    <title>Hai Nguyen-Truong</title>
+    <meta name="description" content="Hai Nguyen-Truong is a PhD student at Northeastern University advancing visual AI across perception, physical reasoning, world models, and physical skill learning.">
+    <link rel="canonical" href="https://itruonghai.com/">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hai Nguyen-Truong">
     <meta property="og:title" content="Hai Nguyen-Truong | PhD Student, Northeastern University">
-    <meta property="og:description" content="PhD student at Northeastern University researching world models, planning, anticipation, and action understanding in egocentric and exocentric video.">
-    <meta property="og:url" content="https://itruonghai.github.io/">
-    <meta property="og:image" content="https://itruonghai.github.io/images/og-card.jpg">
+    <meta property="og:description" content="PhD student at Northeastern University researching visual perception, world models and physical reasoning in video, and interactive physical skill learning.">
+    <meta property="og:url" content="https://itruonghai.com/">
+    <meta property="og:image" content="https://itruonghai.com/images/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
@@ -34,389 +34,645 @@
         })();
     </script>
 
-    <!-- Fonts -->
+    <!-- Two font families: Space Grotesk (display) + Inter (body & tabular numerals) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- FontAwesome for icons -->
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
-
-    <style>
-        body.home { background: var(--bg-primary); }
-        .home .site-atmosphere { position: absolute; inset: 0 0 auto; height: 100vh; opacity: .5; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); mask-image: linear-gradient(180deg, #000 55%, transparent); }
-        .home section[id] { scroll-margin-top: calc(var(--nav-height) + 1rem); }
-        .home-hero { padding: 3.5rem 0 4rem; }
-        .hero-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(260px, .75fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-        .hero-eyebrow, .section-index { font: 600 .72rem/1.4 var(--font-mono); letter-spacing: .12em; color: var(--accent-teal); }
-        .hero-eyebrow { margin-bottom: 1rem; }
-        .hero-title { font-size: clamp(2.8rem, 4.4vw, 4.2rem); letter-spacing: -.06em; line-height: 1.08; margin-bottom: .7rem; }
-        .hero-period { color: var(--accent-teal); }
-        .hero-subtitle { min-height: 1.5em; font-size: clamp(1.1rem, 1.7vw, 1.5rem); font-weight: 600; line-height: 1.4; color: var(--accent-teal); margin-bottom: 1.7rem; }
-        .typewriter-cursor { display: inline-block; margin-left: 2px; animation: cursor-blink 1s steps(1) infinite; }
-        @keyframes cursor-blink { 50% { opacity: 0; } }
-        .hero-intro { font-size: .98rem; line-height: 1.75; color: var(--text-secondary); margin-bottom: .95rem; }
-        .hero-intro strong { color: var(--text-primary); }
-        .hero-actions { display: flex; gap: 1.5rem; margin-top: 1.5rem; }
-        .hero-actions a { font-size: .92rem; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--accent-teal); padding-bottom: .15rem; }
-        .hero-actions a:hover { color: var(--accent-teal); }
-        .hero-portrait-column { display: flex; flex-direction: column; align-items: center; gap: 1.2rem; }
-        .profile-image-wrapper { position: relative; width: min(100%, 300px); aspect-ratio: 4 / 5; perspective: 900px; }
-        .portrait-accent { position: absolute; inset: 12px -10px -10px 12px; border: 1px solid var(--accent-teal); border-radius: 8px; opacity: .55; }
-        .profile-image-container { position: absolute; inset: 0; transform: rotateY(-3deg); transition: transform .35s ease; border-radius: 8px; overflow: hidden; box-shadow: 0 18px 40px -28px var(--shadow-color); }
-        .profile-image-wrapper:hover .profile-image-container { transform: rotateY(0) translateY(-3px); }
-        .profile-image { width: 100%; height: 100%; object-fit: cover; }
-        .social-links { display: flex; gap: 1.5rem; }
-        .social-links a { display: inline-block; font-size: 1.3rem; color: var(--text-secondary); transition: transform .3s, color .3s; }
-        .social-links a:hover { color: var(--accent-teal); transform: scale(1.2) translateY(-3px); text-decoration: none; }
-        .experience-list { display: flex; flex-direction: column; gap: 2.5rem; }
-        .experience-item { --exp-color: var(--accent-blue); position: relative; padding-left: 2rem; border-left: 2px solid var(--exp-color); }
-        .experience-item:nth-child(2) { --exp-color: var(--accent-cyan); }
-        .experience-item:nth-child(3) { --exp-color: var(--accent-teal); }
-        .experience-item::before { content: ''; position: absolute; left: -7px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--exp-color); }
-        .experience-item h3 { margin-bottom: .2rem; font-size: 1.3rem; }
-        .experience-meta { color: var(--text-muted); font-size: .95rem; margin-bottom: .8rem; font-weight: 500; }
-        .experience-item ul, .awards-list { padding-left: 1.2rem; color: var(--text-secondary); }
-        .awards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; }
-        .awards-grid h3 { font-size: 1.3rem; margin-bottom: 1.2rem; color: var(--accent-blue); }
-        .awards-grid > div + div h3 { color: var(--accent-teal); }
-        .awards-list { display: flex; flex-direction: column; gap: .8rem; }
-        .experience-list.glass-card, .awards-grid.glass-card { box-shadow: 0 4px 20px rgba(0, 0, 0, .03); }
-        .section-heading { display: flex; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--border-medium); padding-bottom: 1rem; margin-bottom: 1.6rem; flex-wrap: wrap; }
-        .section-heading h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -.055em; line-height: 1.1; }
-        .section-heading a { margin-left: auto; font-size: .9rem; font-weight: 600; text-decoration: none; }
-        .news-list { list-style: none; padding: .4rem 1.5rem; background: var(--surface-card-solid); border: 1px solid var(--border-soft); border-radius: 8px; box-shadow: var(--glass-shadow); }
-        .news-list li { display: grid; grid-template-columns: 84px 26px minmax(0, 1fr); align-items: baseline; gap: .75rem; padding: .85rem 0; }
-        .news-list li + li { border-top: 1px solid var(--border-soft); }
-        .news-list time { font: 600 .82rem var(--font-mono); color: var(--accent-teal); white-space: nowrap; }
-        .news-icon { font-size: 1.02rem; line-height: 1; }
-        .news-list p { font-size: .92rem; line-height: 1.55; color: var(--text-secondary); }
-        .news-award { color: var(--text-primary); white-space: nowrap; background: color-mix(in srgb, var(--accent-teal) 12%, transparent); border-radius: 3px; padding: .08rem .22rem; }
-        .news-detail { display: block; margin-top: .2rem; color: var(--text-muted); font-size: .86rem; }
-        #featured-publications .projects-grid { margin-top: 1rem; }
-        #featured-publications .paper-card { min-width: min(350px, 82vw); }
-        #featured-publications .order-card,
-        #featured-publications .omr-card { width: min(480px, 85vw); min-width: min(480px, 85vw); max-width: 480px; height: auto; align-self: flex-start; }
-        #featured-publications .paper-card-image { height: 200px; aspect-ratio: auto; background: #fff; }
-        #featured-publications .paper-card-image img { object-fit: contain; object-position: center; }
-        #featured-publications .vatex-card .paper-card-image img { object-fit: cover; }
-        .home .carousel-btn.left { left: -30px; }
-        .home .carousel-btn.right { right: -30px; }
-        @media (max-width: 820px) {
-            .home-hero { padding: 2.5rem 0 4rem; }
-            .hero-layout { grid-template-columns: 1fr; }
-            .hero-portrait-column { flex-direction: row; justify-content: center; }
-            .profile-image-wrapper { width: min(38vw, 185px); }
-            .hero-title { font-size: clamp(2.8rem, 7vw, 4rem); }
-        }
-        @media (max-width: 520px) {
-            .home .reveal, .home .reveal.active { transform: none; }
-            .hero-title { font-size: clamp(2.6rem, 10vw, 3.5rem); }
-            .hero-eyebrow { font-size: .63rem; }
-            .hero-subtitle { font-size: 1.08rem; min-height: 2.8em; }
-            .hero-portrait-column { flex-direction: column; }
-            .profile-image-wrapper { width: min(55vw, 210px); }
-            .section-index { width: 100%; }
-            .news-list { padding: .4rem 1rem; }
-            .news-list li { grid-template-columns: 74px 22px minmax(0, 1fr); gap: .45rem; align-items: start; }
-            .news-list p { font-size: .88rem; }
-            .news-award { white-space: normal; }
-            #featured-publications .paper-card { flex: 0 0 100%; width: 100%; min-width: 0; max-width: 100%; }
-            #featured-publications .paper-card-image { height: auto; aspect-ratio: 2.4 / 1; }
-            #featured-publications .badge { top: 8px; left: 8px; padding: 4px 7px; border-radius: 5px; font-size: .65rem; }
-            #awards .awards-grid { grid-template-columns: minmax(0, 1fr); padding: 1.5rem; }
-            #experience .experience-list { padding: 1.5rem; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .typewriter-cursor { animation: none; }
-            .profile-image-container { transition: none; }
-        }
-    </style>
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css?v=20261211b">
 </head>
 
-<body class="home">
+<body>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo text-gradient" style="display: flex; align-items: center; gap: 0.8rem;">
-                <img src="images/hai-avatar.webp" alt="Hai"
-                    style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover;"
-                    onerror="this.style.display='none'">
-                <span style="font-size: 1.1rem; text-transform: none; letter-spacing: 0;">Hai Nguyen-Truong</span>
+    <!-- Borderless Navigation over y=0 Hero -->
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="index.html" class="brand-mark">
+                <img src="images/hai-avatar.webp" alt="" class="brand-avatar" width="32" height="32">
+                <span>Hai Nguyen-Truong</span>
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">About</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="research.html">Research</a></li>
-            </ul>
-            <button class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Hero / About Section -->
-        <section class="section reveal active home-hero" id="about" data-rail-label="About">
-            <div class="hero-layout">
-                <div class="hero-text">
-                    <p class="hero-eyebrow">COMPUTER VISION · WORLD MODELS</p>
-                    <h1 class="hero-title">Hai Nguyen-Truong<span class="hero-period">.</span></h1>
-                    <p class="hero-subtitle"><span class="typewriter-text">PhD student · Northeastern</span><span class="typewriter-cursor" aria-hidden="true">|</span></p>
-                    <p class="hero-intro">
+            <div class="nav-right">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">About</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="education.html">Education</a></li>
+                </ul>
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch theme">
+                        <i class="fas fa-moon" aria-hidden="true"></i>
+                    </button>
+                    <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+                        <i class="fas fa-bars" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Multi-Layer Foreground Occlusion Hero Stage -->
+    <section class="layered-hero" aria-label="Introduction">
+        <!-- Layer 1: Alpine Landscape Backdrop Plate -->
+        <div class="hero-layer-bg" aria-hidden="true">
+            <img src="images/hero-bg.webp" alt="" fetchpriority="high">
+            <div class="hero-atmosphere-wash"></div>
+        </div>
+
+        <!-- Layer 2: Interactive 3D Optical Trajectory Field -->
+        <canvas class="hero-layer-canvas" id="heroTrajectoryCanvas" aria-hidden="true"></canvas>
+
+        <!-- Layer 3: Monumental Display Typography (Behind Subject) -->
+        <div class="hero-layer-type">
+            <h1 class="hero-display-title">HAI NGUYEN-TRUONG</h1>
+        </div>
+
+        <!-- Layer 4: Foreground Cutout Portrait (Occludes Typography) -->
+        <div class="hero-layer-subject">
+            <img src="images/hai-cutout.webp" alt="Portrait of Hai Nguyen-Truong looking across an alpine lake" fetchpriority="high">
+        </div>
+
+        <!-- Layer 5: Outlined Typographic Depth Echo (Over Subject) -->
+        <div class="hero-layer-type-echo" aria-hidden="true">
+            <span class="hero-display-echo">HAI NGUYEN-TRUONG</span>
+        </div>
+
+        <!-- Layer 6: Lower Horizon Editorial Bar -->
+        <div class="hero-layer-horizon">
+            <div class="hero-horizon-inner">
+                <p class="hero-statement">
+                    PhD student in Computer Science at Northeastern University building visual AI across perception, physical reasoning, and physical skill learning.
+                </p>
+                <div class="hero-horizon-actions">
+                    <div class="hero-social-row" aria-label="External profiles">
+                        <a href="https://scholar.google.com/citations?user=D1ngwXoAAAAJ" target="_blank" rel="noopener noreferrer">Scholar</a>
+                        <a href="https://github.com/itruonghai" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/itruonghai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://drive.google.com/file/d/1Kis2ZPZ2gJV-ZrFErAb52bkWTOyRuCGZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
+                        <a href="#contact" data-email-user="nguyentruonghai141" data-email-domain="gmail.com">Email</a>
+                    </div>
+                    <a href="research.html" class="btn-primary">Explore research</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-main">
+
+        <!-- About & Research Pillars -->
+        <section class="content-section no-border reveal" id="about">
+            <div class="section-header">
+                <h2 class="section-title">Teaching visual systems to perceive, reason about physics, and enable human skill</h2>
+            </div>
+
+            <div class="bio-grid">
+                <div class="bio-prose">
+                    <p>
                         I am a PhD student in Computer Science at <a href="https://www.northeastern.edu/" target="_blank" rel="noopener noreferrer">Northeastern University</a>,
                         advised by Prof. <a href="https://ltorresa.github.io/home.html" target="_blank" rel="noopener noreferrer">Lorenzo Torresani</a>
                         at <a href="https://farsightlab.github.io/" target="_blank" rel="noopener noreferrer">FarSight Lab</a>.
-                        I study <strong>world models for planning and anticipation</strong>, and <strong>action understanding in egocentric and exocentric video</strong>.
+                        My research spans <strong>visual perception</strong>, <strong>physical reasoning</strong> (world models, action anticipation, and planning in egocentric and exocentric video),
+                        and—increasingly—<strong>enabling human skill</strong> through interactive physical skill learning.
                     </p>
-                    <p class="hero-intro">
+                    <p>
                         Previously, I earned an MPhil in Computer Science and Engineering at <a href="https://hkust.edu.hk/" target="_blank" rel="noopener noreferrer">HKUST</a>
                         with Prof. <a href="https://saikit.org/" target="_blank" rel="noopener noreferrer">Sai-Kit Yeung</a>, and a BSc in Computer Science with highest distinction
                         at the <a href="https://hcmus.edu.vn/" target="_blank" rel="noopener noreferrer">University of Science, VNU-HCM</a>.
                     </p>
-                    <p class="hero-intro">
+                    <p>
                         My research experience spans <strong>physics-plausible video generation</strong> at the Google-funded
                         <a href="https://fulbright.edu.vn/" target="_blank" rel="noopener noreferrer">Fulbright AI Institute</a>,
                         <strong>image generation</strong> at <a href="https://www.huawei.com/" target="_blank" rel="noopener noreferrer">Huawei Hong Kong Research Center</a>,
                         and <strong>spatiotemporal segmentation</strong> at <a href="https://vinai.io/" target="_blank" rel="noopener noreferrer">VinAI Research</a> (now part of Qualcomm).
                     </p>
-                    <div class="hero-actions">
-                        <a href="research.html">Research ↗</a>
-                        <a href="education.html">Education ↗</a>
-                        <a href="https://drive.google.com/file/d/1Kis2ZPZ2gJV-ZrFErAb52bkWTOyRuCGZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV ↗</a>
+                </div>
+
+                <ol class="research-arc-ledger" aria-label="Research trajectory">
+                    <li class="arc-item">
+                        <span class="arc-index">01</span>
+                        <div class="arc-body">
+                            <div class="arc-title-row">
+                                <span class="arc-title">Visual perception</span>
+                                <span class="arc-papers">VATEX · TransCues · SegTransVAE</span>
+                            </div>
+                            <p class="arc-desc">Vision-language grounding and fine-grained segmentation across referring expressions, transparent objects, and 3D scans.</p>
+                        </div>
+                    </li>
+                    <li class="arc-item">
+                        <span class="arc-index">02</span>
+                        <div class="arc-body">
+                            <div class="arc-title-row">
+                                <span class="arc-title">Physical reasoning</span>
+                                <span class="arc-papers">OMR · TrajPilot · ORDER</span>
+                            </div>
+                            <p class="arc-desc">World models, camera-trajectory anticipation, and self-supervised temporal representations for video planning and physics.</p>
+                        </div>
+                    </li>
+                    <li class="arc-item arc-item-current">
+                        <span class="arc-index">03</span>
+                        <div class="arc-body">
+                            <div class="arc-title-row">
+                                <span class="arc-title">Enabling human skill</span>
+                                <span class="arc-badge">Current push</span>
+                            </div>
+                            <p class="arc-desc">3D human motion understanding and interactive visual feedback that close the loop from observation to physical skill mastery.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+
+            <!-- Interactive Research Showcase Using Real Paper Media (OMR, TrajPilot, ORDER) -->
+            <div class="pillars-stage">
+                <div class="pillars-controls-row">
+                    <h3 class="pillars-lead-heading">Core research directions</h3>
+                    <div class="segmented-control" role="tablist" aria-label="Research directions">
+                        <button type="button" role="tab" class="segmented-option active" aria-selected="true" data-pillar-tab="world-models">World models</button>
+                        <button type="button" role="tab" class="segmented-option" aria-selected="false" data-pillar-tab="egocentric">Egocentric planning</button>
+                        <button type="button" role="tab" class="segmented-option" aria-selected="false" data-pillar-tab="procedural">Procedural time</button>
                     </div>
                 </div>
 
-                <div class="hero-portrait-column">
-                    <div class="profile-image-wrapper">
-                        <div class="portrait-accent" aria-hidden="true"></div>
-                        <div class="profile-image-container">
-                            <img src="images/hai.webp" alt="Portrait of Hai Nguyen-Truong" class="profile-image" fetchpriority="high">
+                <div class="research-workbench" id="researchWorkbench">
+
+                    <!-- PILLAR 1: OMR (Full-width stacked fit for wide 2.45:1 side-by-side paper videos) -->
+                    <div class="workbench-panel panel-stacked active" role="tabpanel" data-pillar-panel="world-models">
+                        <div class="workbench-stage stage-wide-video">
+                            <video id="omrVideoPlayer" class="wide-paper-video" autoplay loop muted playsinline controls poster="omr/assets/videos/teaser/backflip-annotated.webp">
+                                <source src="omr/assets/videos/teaser/backflip-annotated.mp4" type="video/mp4">
+                            </video>
+                        </div>
+
+                        <div class="workbench-bottombar">
+                            <div class="workbench-copy">
+                                <span class="workbench-venue">BMVC 2026 · World Models</span>
+                                <h3>Off-Manifold Refinement (OMR)</h3>
+                                <p>
+                                    Video generators render convincing frames while breaking physical laws.
+                                    OMR uses a frozen world model to steer a frozen video generator's intermediate latents during a single sampling pass before decoding completes.
+                                </p>
+                                <a href="omr/" class="workbench-link">Explore OMR project page</a>
+                            </div>
+
+                            <div class="workbench-control-box">
+                                <div class="control-header">
+                                    <span class="control-label">Select paper result (Wan2.2 vs. OMR)</span>
+                                </div>
+                                <div class="segmented-control dark-segmented" role="tablist" aria-label="Select OMR video comparison">
+                                    <button type="button" role="tab" class="segmented-option active" aria-selected="true"
+                                        data-omr-clip="omr/assets/videos/teaser/backflip-annotated.mp4"
+                                        data-omr-poster="omr/assets/videos/teaser/backflip-annotated.webp"
+                                        data-omr-note="Backflip landing: Wan2.2 baseline loses leg mechanics mid-air while OMR settles naturally into the cushion.">Backflip</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false"
+                                        data-omr-clip="omr/assets/videos/highlights/balloon-rupture.mp4"
+                                        data-omr-poster="omr/assets/videos/highlights/balloon-rupture.webp"
+                                        data-omr-note="Balloon impact: OMR preserves realistic elastic contact and rupture against the brick surface.">Balloon</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false"
+                                        data-omr-clip="omr/assets/videos/highlights/towel-water.mp4"
+                                        data-omr-poster="omr/assets/videos/highlights/towel-water.webp"
+                                        data-omr-note="Fluid dispersion: baseline emits repeated directional jets while OMR disperses realistic water droplets.">Water</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false"
+                                        data-omr-clip="omr/assets/videos/highlights/ring-support.mp4"
+                                        data-omr-poster="omr/assets/videos/highlights/ring-support.webp"
+                                        data-omr-note="Rigid support: OMR maintains consistent contact geometry and gravity-respecting motion.">Ring</button>
+                                </div>
+                                <p class="control-caption" id="omrClipCaption">
+                                    Backflip landing: Wan2.2 baseline loses leg mechanics mid-air while OMR settles naturally into the cushion.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                    <div class="social-links">
-                        <a href="https://scholar.google.com/citations?user=D1ngwXoAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
-                        <a href="https://github.com/itruonghai" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-                        <a href="https://www.linkedin.com/in/itruonghai/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-                        <a href="https://drive.google.com/file/d/1Kis2ZPZ2gJV-ZrFErAb52bkWTOyRuCGZ/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="CV" title="CV"><i class="fas fa-file-lines" aria-hidden="true"></i></a>
-                        <a href="mailto:nguyentruonghai141@gmail.com" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+
+                    <!-- PILLAR 2: TrajPilot (Exact 1:1 square fit for animated basketball story GIF) -->
+                    <div class="workbench-panel panel-square" id="trajPilotPanel" role="tabpanel" data-pillar-panel="egocentric">
+                        <div class="workbench-stage stage-square-media">
+                            <img id="trajMediaImg" src="images/trajpilot-story.webp" alt="TrajPilot animated basketball story showing how predicted future head trajectories disambiguate Left miss, Make, and Right miss from the same first-person view" class="square-paper-img" loading="lazy">
+                        </div>
+
+                        <div class="workbench-sidebar">
+                            <div class="workbench-copy">
+                                <span class="workbench-venue">NeurIPS 2026 · NECV 2026 Oral</span>
+                                <h3>TrajPilot: Trajectory-Conditioned Prediction</h3>
+                                <p>
+                                    From the same first-person view, subtle future head motion reveals intent and outcome.
+                                    TrajPilot forecasts plausible 3D camera trajectories and conditions action anticipation and planning directly on predicted motion.
+                                </p>
+                            </div>
+
+                            <div class="workbench-control-box">
+                                <div class="control-header">
+                                    <span class="control-label">Select paper visual</span>
+                                </div>
+                                <div class="segmented-control dark-segmented" role="tablist" aria-label="Select TrajPilot paper figure">
+                                    <button type="button" role="tab" class="segmented-option active" aria-selected="true"
+                                        data-traj-media="images/trajpilot-story.webp"
+                                        data-traj-layout="square"
+                                        data-traj-note="Animated NECV 2026 oral figure: one first-person basketball frame branches into Left miss, Make, or Right miss based on head trajectory.">Story GIF</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false"
+                                        data-traj-media="https://farsightlab.github.io/TrajPilot/assets/teaser.jpg"
+                                        data-traj-layout="wide"
+                                        data-traj-note="Paper teaser: predicted future camera trajectories disambiguate outcomes without observing the future video.">Teaser</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false"
+                                        data-traj-media="https://farsightlab.github.io/TrajPilot/assets/qualitative.jpg"
+                                        data-traj-layout="wide"
+                                        data-traj-note="Qualitative predictions across egocentric action anticipation and procedure planning benchmarks.">Results</button>
+                                </div>
+                                <p class="control-caption" id="trajMediaCaption">
+                                    Animated NECV 2026 oral figure: one first-person basketball frame branches into Left miss, Make, or Right miss based on head trajectory.
+                                </p>
+                            </div>
+
+                            <div class="workbench-footer-link">
+                                <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer" class="workbench-link">Explore TrajPilot project page</a>
+                            </div>
+                        </div>
                     </div>
+
+                    <!-- PILLAR 3: ORDER (Dual Real Pour-Over Filmstrips + Lightweight Paper Figures) -->
+                    <div class="workbench-panel panel-order" id="orderPanel" role="tabpanel" data-pillar-panel="procedural">
+                        <div class="workbench-stage order-visual-stage" id="orderVisualStage">
+                            <div class="order-strips-wrap" id="orderStripsWrap">
+                                <div class="order-strip-block">
+                                    <div class="order-strip-head">
+                                        <span>Execution A · Bright oak kitchen</span>
+                                        <span class="order-step-readout tabular" id="orderBinLabelA">Clock bin 3 / 4</span>
+                                    </div>
+                                    <div class="order-filmstrip">
+                                        <img src="images/order-exec-a.webp" alt="Four sequential instructional video frames of pour-over coffee preparation in a warm oak kitchen" loading="lazy">
+                                        <div class="order-frame-grid" role="group" aria-label="Select clock bin on Execution A">
+                                            <button type="button" class="order-frame-cell" data-clock-step="0" aria-label="Clock step 1 of 4"></button>
+                                            <button type="button" class="order-frame-cell" data-clock-step="1" aria-label="Clock step 2 of 4"></button>
+                                            <button type="button" class="order-frame-cell active" data-clock-step="2" aria-label="Clock step 3 of 4"></button>
+                                            <button type="button" class="order-frame-cell" data-clock-step="3" aria-label="Clock step 4 of 4"></button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="order-sync-rail" aria-hidden="true">
+                                    <span class="order-sync-marker" id="orderSyncMarker">Same relative clock (&tau; = 0.63) &rarr; aligned procedural step, zero labels</span>
+                                </div>
+
+                                <div class="order-strip-block">
+                                    <div class="order-strip-head">
+                                        <span>Execution B · Dark slate kitchen</span>
+                                        <span class="order-step-readout tabular" id="orderBinLabelB">Clock bin 3 / 4</span>
+                                    </div>
+                                    <div class="order-filmstrip">
+                                        <img src="images/order-exec-b.webp" alt="Four sequential instructional video frames of a different person making pour-over coffee in a dark slate kitchen" loading="lazy">
+                                        <div class="order-frame-grid" role="group" aria-label="Select clock bin on Execution B">
+                                            <button type="button" class="order-frame-cell" data-clock-step="0" aria-label="Clock step 1 of 4"></button>
+                                            <button type="button" class="order-frame-cell" data-clock-step="1" aria-label="Clock step 2 of 4"></button>
+                                            <button type="button" class="order-frame-cell active" data-clock-step="2" aria-label="Clock step 3 of 4"></button>
+                                            <button type="button" class="order-frame-cell" data-clock-step="3" aria-label="Clock step 4 of 4"></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <img id="orderFigureImg" src="https://farsightlab.github.io/ORDER/assets/figures/teaser.png" alt="ORDER overview figure showing relative clock supervision aligning procedural representations" class="order-paper-figure" hidden loading="lazy">
+                        </div>
+
+                        <div class="workbench-sidebar">
+                            <div class="workbench-copy">
+                                <span class="workbench-venue">arXiv 2026 · Procedural Video</span>
+                                <h3>ORDER: The Clock Is the Label</h3>
+                                <p>
+                                    Two different people in completely different kitchens follow the same underlying procedure.
+                                    ORDER post-trains visual encoders using only relative temporal position, matching steps across scenes with zero step labels.
+                                </p>
+                            </div>
+
+                            <div class="workbench-control-box">
+                                <div class="segmented-control dark-segmented" role="tablist" aria-label="Select ORDER view">
+                                    <button type="button" role="tab" class="segmented-option active" aria-selected="true" data-order-view="strips">Filmstrips</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false" data-order-view="teaser" data-order-src="https://farsightlab.github.io/ORDER/assets/figures/teaser.png">Overview</button>
+                                    <button type="button" role="tab" class="segmented-option" aria-selected="false" data-order-view="qualitative" data-order-src="https://farsightlab.github.io/ORDER/assets/figures/qualitative.png">Results</button>
+                                </div>
+
+                                <div id="orderSliderGroup">
+                                    <div class="control-header">
+                                        <label for="orderClockSlider" class="control-label">Relative clock (&tau; = t / T)</label>
+                                        <output id="orderClockVal" class="control-value tabular">0.63</output>
+                                    </div>
+                                    <input id="orderClockSlider" type="range" min="0" max="3" step="1" value="2" class="workbench-slider">
+                                    <div class="metric-readout-row">
+                                        <div>
+                                            <span class="metric-caption">Frozen (&tau;)</span>
+                                            <strong class="metric-val tabular muted-val">0.10</strong>
+                                        </div>
+                                        <div>
+                                            <span class="metric-caption">ORDER (&tau;)</span>
+                                            <strong class="metric-val tabular">0.76</strong>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <p class="control-caption" id="orderFigureCaption" hidden>
+                                    Shared relative clock targets align different executions in feature space without step annotations.
+                                </p>
+                            </div>
+
+                            <div class="workbench-footer-link">
+                                <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="workbench-link">Explore ORDER project page</a>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
-
         </section>
 
-        <!-- News Section -->
-        <section class="section reveal" id="news">
-            <div class="section-heading">
-                <span class="section-index">01 / MILESTONES</span>
-                <h2>Latest news<span class="hero-period">.</span></h2>
+        <!-- Latest News Ledger -->
+        <section class="content-section reveal" id="news">
+            <div class="section-header">
+                <h2 class="section-title">Latest news</h2>
             </div>
-            <ul class="news-list">
-                <li><time datetime="2026-12">12.2026</time><span class="news-icon" aria-hidden="true">🎤</span><p>Gave an <strong class="news-award">Oral Presentation</strong> on <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">TrajPilot</a> at the <a href="https://necv2026.github.io/" target="_blank" rel="noopener noreferrer">New England Computer Vision (NECV) Workshop 2026</a>.</p></li>
-                <li><time datetime="2026-12">12.2026</time><span class="news-icon" aria-hidden="true">📄</span><p>Released our new preprint <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer">ORDER</a> (<a href="https://arxiv.org/abs/2612.04679" target="_blank" rel="noopener noreferrer">arXiv</a>), learning procedural video representations using only relative time as supervision.</p></li>
-                <li><time datetime="2026-10">10.2026</time><span class="news-icon" aria-hidden="true">🏅</span><p>Recognized as a <strong class="news-award">Top Reviewer</strong> at NeurIPS 2026. See you in Atlanta!</p></li>
-                <li><time datetime="2026-09">09.2026</time><span class="news-icon" aria-hidden="true">📄</span><p><a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">TrajPilot</a> accepted at NeurIPS 2026. Our work uses predicted camera trajectories to anticipate actions from first-person video.</p></li>
-                <li><time datetime="2026-09">09.2026</time><span class="news-icon" aria-hidden="true">🎓</span><p>Started my PhD at Northeastern University.</p></li>
-                <li><time datetime="2026-08">08.2026</time><span class="news-icon" aria-hidden="true">📄</span><p><a href="omr/">OMR</a> accepted at BMVC 2026; concluded my research assistantship at the Google-funded Fulbright AI Institute.</p></li>
-                <li><time datetime="2026-07">07.2026</time><span class="news-icon" aria-hidden="true">🥈</span><p>Second prize at <a href="https://en.nhandan.vn/viet-nam-ai-innovation-challenge-2026-crowns-champions-in-ha-noi-post164546.html" target="_blank" rel="noopener noreferrer">VAIC</a> (nearly 1,500 contestants, 340 teams) for <a href="https://tangent.genation.ai/en" target="_blank" rel="noopener noreferrer">Tangent</a> · <strong class="news-award">$5,000 cash</strong><span class="news-detail">One week after the Mobility win, our AI-for-education project turned lectures into vivid, interactive video lessons.</span></p></li>
-                <li><time datetime="2026-07">07.2026</time><span class="news-icon" aria-hidden="true">🏆</span><p>First prize in Mobility at <a href="https://aabw.genaifund.ai/" target="_blank" rel="noopener noreferrer">GenAI Fund’s Agentic AI Build Week</a> (2,000 builders) · <strong class="news-award">$15,000 OpenAI credits</strong> + <strong class="news-award">$250,000 Microsoft startup fund</strong><span class="news-detail">The enterprise track focused on context-aware AI for digital mobility and location intelligence.</span></p></li>
-                <li><time datetime="2025-11">11.2025</time><span class="news-icon" aria-hidden="true">📄</span><p><a href="https://transcues.hkustvgd.com/" target="_blank" rel="noopener noreferrer">TransCues</a> accepted at WACV 2026.</p></li>
+
+            <ul class="news-ledger">
+                <li>
+                    <time class="news-date" datetime="2026-12">12.2026</time>
+                    <p class="news-body">
+                        Gave an <strong>Oral Presentation</strong> on <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">TrajPilot</a>
+                        at the <a href="https://necv2026.github.io/" target="_blank" rel="noopener noreferrer">New England Computer Vision (NECV) Workshop 2026</a>.
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-12">12.2026</time>
+                    <p class="news-body">
+                        Released our new preprint <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer">ORDER</a>
+                        (<a href="https://arxiv.org/abs/2612.04679" target="_blank" rel="noopener noreferrer">arXiv</a>), learning procedural video representations using only relative time as supervision.
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-10">10.2026</time>
+                    <p class="news-body">
+                        Recognized as a <strong>Top Reviewer</strong> at NeurIPS 2026. See you in Atlanta!
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-09">09.2026</time>
+                    <p class="news-body">
+                        <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">TrajPilot</a> accepted at NeurIPS 2026.
+                        Our work uses predicted camera trajectories to anticipate actions from first-person video.
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-09">09.2026</time>
+                    <p class="news-body">Started my PhD at Northeastern University.</p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-08">08.2026</time>
+                    <p class="news-body">
+                        <a href="omr/">OMR</a> accepted at BMVC 2026; concluded my research assistantship at the Google-funded Fulbright AI Institute.
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-07">07.2026</time>
+                    <p class="news-body">
+                        Second prize at <a href="https://en.nhandan.vn/viet-nam-ai-innovation-challenge-2026-crowns-champions-in-ha-noi-post164546.html" target="_blank" rel="noopener noreferrer">VAIC</a>
+                        (nearly 1,500 contestants, 340 teams) for <a href="https://tangent.genation.ai/en" target="_blank" rel="noopener noreferrer">Tangent</a>, awarding <strong>$5,000 cash</strong>.
+                        <span class="news-subnote">One week after the Mobility win, our AI-for-education project turned lectures into vivid, interactive video lessons.</span>
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2026-07">07.2026</time>
+                    <p class="news-body">
+                        First prize in Mobility at <a href="https://aabw.genaifund.ai/" target="_blank" rel="noopener noreferrer">GenAI Fund's Agentic AI Build Week</a>
+                        (2,000 builders), awarding <strong>$15,000 OpenAI credits</strong> and <strong>$250,000 Microsoft startup fund</strong>.
+                        <span class="news-subnote">The enterprise track focused on context-aware AI for digital mobility and location intelligence.</span>
+                    </p>
+                </li>
+                <li>
+                    <time class="news-date" datetime="2025-11">11.2025</time>
+                    <p class="news-body">
+                        <a href="https://transcues.hkustvgd.com/" target="_blank" rel="noopener noreferrer">TransCues</a> accepted at WACV 2026.
+                    </p>
+                </li>
             </ul>
         </section>
 
-        <!-- Featured Publications Section -->
-        <section class="section reveal" id="featured-publications">
-            <div class="section-heading">
-                <span class="section-index">02 / SELECTED WORK</span>
-                <h2>Featured publications<span class="hero-period">.</span></h2>
-                <a href="research.html">All research ↗</a>
+        <!-- Featured Publications -->
+        <section class="content-section reveal" id="featured-publications">
+            <div class="section-header">
+                <h2 class="section-title">Selected publications</h2>
+                <a href="research.html" class="section-link">View all 6 publications</a>
             </div>
 
-            <div class="projects-carousel-container" style="position: relative; padding: 0 10px;">
-                <button class="carousel-btn left" onclick="scrollCarousel(-1)" aria-label="Scroll left">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-
-                <div class="projects-grid" id="projectsCarousel">
-
-                    <div class="paper-card order-card">
-                        <div class="paper-card-image">
-                            <div class="badge">arXiv 2026</div>
-                            <img src="https://farsightlab.github.io/ORDER/assets/figures/teaser.png" alt="ORDER uses relative temporal position within instructional videos to post-train visual encoders for procedural understanding" loading="lazy">
+            <!-- Lead Full-Width Spotlight: ORDER -->
+            <article class="pub-spotlight">
+                <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="pub-media-frame">
+                    <img src="images/pubs/order-teaser.webp" alt="ORDER uses relative temporal position within instructional videos to post-train visual encoders for procedural understanding" loading="lazy">
+                </a>
+                <div class="pub-spotlight-meta">
+                    <div class="pub-spotlight-head">
+                        <div class="pub-meta-row">
+                            <span class="pub-venue">arXiv 2026</span>
+                            <span class="pub-venue-note">Procedural Video · Preprint</span>
                         </div>
-                        <div class="paper-card-text">
-                            <div class="paper-card-top">
-                                <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="paper-card-title">The Clock Is the Label: Learning Procedural Representations from Instructional Video</a>
-                                <p class="paper-card-authors"><strong>Hai Nguyen-Truong</strong><sup>*</sup>, Luigi Seminara<sup>*</sup>, Antonino Furnari, Lorenzo Torresani <span style="opacity: .75; font-size: .85em;">(* equal contribution)</span></p>
-                            </div>
-                            <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="paper-card-btn"><i class="fas fa-globe" aria-hidden="true"></i> Project Page</a>
-                            <p class="paper-card-desc">ORDER post-trains pretrained visual encoders for procedural understanding using only the relative temporal position of each window within an instructional video—without step names, labels, or boundaries. This simple clock-based signal substantially boosts zero-shot step retrieval, online action segmentation, and zero-shot plan selection.</p>
+                        <h3 class="pub-title">
+                            <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer">
+                                The Clock Is the Label: Learning Procedural Representations from Instructional Video
+                            </a>
+                        </h3>
+                        <p class="pub-authors">
+                            <strong>Hai Nguyen-Truong</strong><sup>*</sup>, Luigi Seminara<sup>*</sup>, Antonino Furnari, Lorenzo Torresani (* equal contribution)
+                        </p>
+                    </div>
+                    <div class="pub-spotlight-summary">
+                        <p class="pub-desc">
+                            ORDER post-trains pretrained visual encoders for procedural understanding using only the relative temporal position of each window within an instructional video, without step names, labels, or boundaries. This simple clock-based signal substantially boosts zero-shot step retrieval, online action segmentation, and zero-shot plan selection.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://farsightlab.github.io/ORDER/" target="_blank" rel="noopener noreferrer" class="pub-chip">Project page</a>
+                            <a href="https://arxiv.org/abs/2612.04679" target="_blank" rel="noopener noreferrer" class="pub-chip">Paper (arXiv)</a>
                         </div>
                     </div>
-
-                    <div class="paper-card">
-                        <div class="paper-card-image">
-                            <div class="badge">NeurIPS 2026</div>
-                            <img src="https://farsightlab.github.io/TrajPilot/assets/teaser.jpg" alt="TrajPilot uses predicted future camera trajectories to distinguish possible outcomes from an egocentric view" loading="lazy">
-                        </div>
-                        <div class="paper-card-text">
-                            <div class="paper-card-top">
-                                <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer" class="paper-card-title">How You Move Tells What You'll Do: Trajectory-Conditioned Egocentric Prediction</a>
-                                <p class="paper-card-authors">Sejoon Jun, <strong>Hai Nguyen-Truong</strong>, Luigi Seminara, Lorenzo Torresani</p>
-                            </div>
-                            <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer" class="paper-card-btn"><i class="fas fa-globe" aria-hidden="true"></i> Project Page</a>
-                            <p class="paper-card-desc">TrajPilot predicts possible future camera trajectories from first-person video and uses them to guide action prediction. Motion supplies a fine-grained signal of intent, helping the model plan action sequences and anticipate what someone will do next without observing their future path.</p>
-                        </div>
-                    </div>
-
-                    <div class="paper-card omr-card">
-                        <div class="paper-card-image">
-                            <div class="badge">BMVC 2026</div>
-                            <img src="images/omr-method.webp" alt="OMR guides video generation within the sampling trajectory instead of selecting among decoded candidates" loading="lazy">
-                        </div>
-                        <div class="paper-card-text">
-                            <div class="paper-card-top">
-                                <a href="omr/" class="paper-card-title">Off-Manifold Refinement: Guiding Video Generators with a Frozen World Model</a>
-                                <p class="paper-card-authors"><strong>Hai Nguyen-Truong</strong>, Tuan-Anh Vu, Dang Huynh</p>
-                            </div>
-                            <a href="omr/" class="paper-card-btn"><i class="fas fa-globe" aria-hidden="true"></i> Project Page</a>
-                            <p class="paper-card-desc">Video generators can make convincing frames but get the physics wrong. OMR uses a frozen world model to steer a frozen video generator during a single sampling run. A small adapter connects the generator’s intermediate latents to the world model, so it can guide the video before it is finished.</p>
-                        </div>
-                    </div>
-
-                    <div class="paper-card vatex-card">
-                        <div class="paper-card-image">
-                            <div class="badge">WACV 2025</div>
-                            <img src="https://vatex.hkustvgd.com/static/images/teaser.png" alt="VATEX" loading="lazy">
-                        </div>
-                        <div class="paper-card-text">
-                            <div class="paper-card-top">
-                                <a href="https://openaccess.thecvf.com/content/WACV2025/html/Nguyen-Truong_Vision-Aware_Text_Features_in_Referring_Image_Segmentation_From_Object_Understanding_WACV_2025_paper.html"
-                                    target="_blank" class="paper-card-title">Vision-Aware Text Features in Referring
-                                    Expression
-                                    Segmentation: From Object Understanding to Context Understanding</a>
-                                <p class="paper-card-authors"><strong>Hai Nguyen-Truong</strong>, E-Ro Nguyen, Tuan-Anh
-                                    Vu,
-                                    Minh-Triet Tran, Binh-Son Hua, Sai-Kit Yeung</p>
-                            </div>
-
-                            <a href="https://vatex.hkustvgd.com/" target="_blank" class="paper-card-btn"><i
-                                    class="fas fa-globe"></i> Project Page</a>
-
-                            <p class="paper-card-desc">VATEX is a novel method for referring image segmentation that
-                                leverages vision-aware text features to improve text understanding. By decomposing
-                                language
-                                cues into object and context understanding, the model can better localize objects and
-                                interpret complex sentences, leading to significant performance gains.</p>
-                        </div>
-                    </div>
-
-                    <div class="paper-card">
-                        <div class="paper-card-image">
-                            <div class="badge">ISBI 2022</div>
-                            <img src="https://raw.githubusercontent.com/itruonghai/SegTransVAE/refs/heads/main/figure/SegTransVAE.png"
-                                alt="SegTransVAE" loading="lazy">
-                        </div>
-                        <div class="paper-card-text">
-                            <div class="paper-card-top">
-                                <a href="https://ieeexplore.ieee.org/document/9761417" target="_blank"
-                                    class="paper-card-title">SegTransVAE: Hybrid CNN - Transformer with Regularization
-                                    for
-                                    medical image segmentation</a>
-                                <p class="paper-card-authors"><strong>Hai Nguyen-Truong</strong>, Quan-Dung Pham, Nam
-                                    Nguyen
-                                    Phuong, Khoa NA Nguyen, Chanh DT Nguyen, Trung Bui, Steven QH Truong</p>
-                            </div>
-
-                            <a href="https://ieeexplore.ieee.org/document/9761417" target="_blank"
-                                class="paper-card-btn"><i class="fas fa-file-alt"></i> Paper</a>
-
-                            <p class="paper-card-desc">SegTransVAE is the first work exploiting the hybrid architecture
-                                between CNN, Transformers with the Variational Autoencoder (VAE) branch to the network
-                                to
-                                reconstruct the input images jointly with segmentation.</p>
-                        </div>
-                    </div>
-
                 </div>
+            </article>
 
-                <button class="carousel-btn right" onclick="scrollCarousel(1)" aria-label="Scroll right">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
+            <!-- Editorial Publication Rows -->
+            <div class="pub-list">
+                <article class="pub-row">
+                    <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer" class="pub-media-frame">
+                        <img src="images/pubs/trajpilot-teaser.webp" alt="TrajPilot uses predicted future camera trajectories to distinguish possible outcomes from an egocentric view" loading="lazy">
+                    </a>
+                    <div class="pub-copy">
+                        <div class="pub-meta-row">
+                            <span class="pub-venue">NeurIPS 2026</span>
+                            <span class="pub-venue-note">NECV 2026 Oral</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer">
+                                How You Move Tells What You'll Do: Trajectory-Conditioned Egocentric Prediction
+                            </a>
+                        </h3>
+                        <p class="pub-authors">Sejoon Jun, <strong>Hai Nguyen-Truong</strong>, Luigi Seminara, Lorenzo Torresani</p>
+                        <p class="pub-desc">
+                            TrajPilot predicts possible future camera trajectories from first-person video and uses them to guide action prediction. Motion supplies a fine-grained signal of intent, helping the model plan action sequences and anticipate what someone will do next without observing their future path.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://farsightlab.github.io/TrajPilot/" target="_blank" rel="noopener noreferrer" class="pub-chip">Project page</a>
+                            <a href="https://arxiv.org/abs/2605.20388" target="_blank" rel="noopener noreferrer" class="pub-chip">Paper (arXiv)</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-row">
+                    <a href="omr/" class="pub-media-frame surface-neutral">
+                        <img src="images/pubs/omr-method.webp" alt="OMR guides video generation within the sampling trajectory instead of selecting among decoded candidates" loading="lazy">
+                    </a>
+                    <div class="pub-copy">
+                        <div class="pub-meta-row">
+                            <span class="pub-venue">BMVC 2026</span>
+                            <span class="pub-venue-note">World Models &amp; Video Generation</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="omr/">Off-Manifold Refinement: Guiding Video Generators with a Frozen World Model</a>
+                        </h3>
+                        <p class="pub-authors"><strong>Hai Nguyen-Truong</strong>, Tuan-Anh Vu, Dang Huynh</p>
+                        <p class="pub-desc">
+                            Video generators can make convincing frames but get the physics wrong. OMR uses a frozen world model to steer a frozen video generator during a single sampling run. A small adapter connects the generator's intermediate latents to the world model, so it can guide the video before it is finished.
+                        </p>
+                        <div class="pub-links">
+                            <a href="omr/" class="pub-chip">Project page</a>
+                            <a href="omr/assets/omr-paper.pdf" target="_blank" rel="noopener noreferrer" class="pub-chip">Paper (PDF)</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-row">
+                    <a href="https://vatex.hkustvgd.com/" target="_blank" rel="noopener noreferrer" class="pub-media-frame">
+                        <img src="images/pubs/vatex-teaser.webp" alt="VATEX referring expression segmentation results" loading="lazy">
+                    </a>
+                    <div class="pub-copy">
+                        <div class="pub-meta-row">
+                            <span class="pub-venue">WACV 2025</span>
+                            <span class="pub-venue-note">Referring Image Segmentation</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://openaccess.thecvf.com/content/WACV2025/html/Nguyen-Truong_Vision-Aware_Text_Features_in_Referring_Image_Segmentation_From_Object_Understanding_WACV_2025_paper.html" target="_blank" rel="noopener noreferrer">
+                                Vision-Aware Text Features in Referring Expression Segmentation: From Object Understanding to Context Understanding
+                            </a>
+                        </h3>
+                        <p class="pub-authors"><strong>Hai Nguyen-Truong</strong>, E-Ro Nguyen, Tuan-Anh Vu, Minh-Triet Tran, Binh-Son Hua, Sai-Kit Yeung</p>
+                        <p class="pub-desc">
+                            VATEX introduces vision-aware text features for referring image segmentation. By decomposing language cues into object and context understanding, the model localizes referred regions more accurately and interprets complex sentences.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://vatex.hkustvgd.com/" target="_blank" rel="noopener noreferrer" class="pub-chip">Project page</a>
+                            <a href="https://openaccess.thecvf.com/content/WACV2025/html/Nguyen-Truong_Vision-Aware_Text_Features_in_Referring_Image_Segmentation_From_Object_Understanding_WACV_2025_paper.html" target="_blank" rel="noopener noreferrer" class="pub-chip">Paper</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-row">
+                    <a href="https://ieeexplore.ieee.org/document/9761417" target="_blank" rel="noopener noreferrer" class="pub-media-frame">
+                        <img src="images/pubs/segtransvae-arch.webp" alt="SegTransVAE architecture diagram" loading="lazy">
+                    </a>
+                    <div class="pub-copy">
+                        <div class="pub-meta-row">
+                            <span class="pub-venue">ISBI 2022</span>
+                            <span class="pub-venue-note">3D Medical Segmentation</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://ieeexplore.ieee.org/document/9761417" target="_blank" rel="noopener noreferrer">
+                                SegTransVAE: Hybrid CNN - Transformer with Regularization for medical image segmentation
+                            </a>
+                        </h3>
+                        <p class="pub-authors"><strong>Hai Nguyen-Truong</strong>, Quan-Dung Pham, Nam Nguyen Phuong, Khoa NA Nguyen, Chanh DT Nguyen, Trung Bui, Steven QH Truong</p>
+                        <p class="pub-desc">
+                            SegTransVAE combines a hybrid CNN and Transformer encoder with a Variational Autoencoder (VAE) regularization branch to reconstruct input images jointly alongside 3D medical segmentation.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://github.com/itruonghai/SegTransVAE" target="_blank" rel="noopener noreferrer" class="pub-chip">Code</a>
+                            <a href="https://ieeexplore.ieee.org/document/9761417" target="_blank" rel="noopener noreferrer" class="pub-chip">Paper</a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
 
         <!-- Experience Section -->
-        <section class="section reveal" id="experience">
-            <div class="section-heading">
-                <span class="section-index">03 / EXPERIENCE</span>
-                <h2>Where I’ve worked<span class="hero-period">.</span></h2>
+        <section class="content-section reveal" id="experience">
+            <div class="section-header">
+                <h2 class="section-title">Research experience</h2>
             </div>
-            <div class="glass-card experience-list">
-                <div class="experience-item">
-                    <h3>Research Assistant in Computer Vision</h3>
-                    <p class="experience-meta">2025.08 – 2026.08 | <a href="https://fulbright.edu.vn/" target="_blank" rel="noopener noreferrer">Fulbright AI Institute, Fulbright University Vietnam</a> · Google-funded</p>
-                    <ul>
-                        <li>Researched video diffusion models, focusing on the physical plausibility of generated video.</li>
-                        <li>Hosted weekly group meetings and research seminars for our computer vision group.</li>
-                        <li>Mentored junior students on computer vision capstone and thesis projects.</li>
-                    </ul>
-                </div>
 
-                <div class="experience-item">
-                    <h3>AI Research Engineer</h3>
-                    <p class="experience-meta">2024.11 – 2025.04 | <a href="https://www.huawei.com/" target="_blank" rel="noopener noreferrer">Huawei Hong Kong Research Center</a></p>
-                    <ul>
-                        <li>Contributed to the <a href="https://github.com/mindspore-lab/mindone" target="_blank" rel="noopener noreferrer">MindONE</a> project, focusing on multimodal/multitask generation models and optimizing them for Ascend NPUs.</li>
-                    </ul>
-                </div>
+            <div class="experience-ledger">
+                <article class="exp-row">
+                    <span class="exp-period">2025.08–2026.08</span>
+                    <div class="exp-content">
+                        <h3>Research Assistant in Computer Vision</h3>
+                        <p class="exp-org">
+                            <a href="https://fulbright.edu.vn/" target="_blank" rel="noopener noreferrer">Fulbright AI Institute, Fulbright University Vietnam</a> (Google-funded)
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Researched video diffusion models, focusing on the physical plausibility of generated video.</li>
+                            <li>Hosted weekly group meetings and research seminars for our computer vision group.</li>
+                            <li>Mentored junior students on computer vision capstone and thesis projects.</li>
+                        </ul>
+                    </div>
+                </article>
 
-                <div class="experience-item">
-                    <h3>Research Resident</h3>
-                    <p class="experience-meta">2022.03 – 2022.07 | <a href="https://vinai.io/" target="_blank" rel="noopener noreferrer">VinAI Research</a></p>
-                    <ul>
-                        <li>Researched spatiotemporal tasks: video instance/panoptic segmentation and 4D point cloud panoptic segmentation.</li>
-                    </ul>
-                </div>
+                <article class="exp-row">
+                    <span class="exp-period">2024.11–2025.04</span>
+                    <div class="exp-content">
+                        <h3>AI Research Engineer</h3>
+                        <p class="exp-org">
+                            <a href="https://www.huawei.com/" target="_blank" rel="noopener noreferrer">Huawei Hong Kong Research Center</a>
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Contributed to the <a href="https://github.com/mindspore-lab/mindone" target="_blank" rel="noopener noreferrer">MindONE</a> project, focusing on multimodal and multitask generation models and optimizing them for Ascend NPUs.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="exp-row">
+                    <span class="exp-period">2022.03–2022.07</span>
+                    <div class="exp-content">
+                        <h3>Research Resident</h3>
+                        <p class="exp-org">
+                            <a href="https://vinai.io/" target="_blank" rel="noopener noreferrer">VinAI Research</a>
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Researched spatiotemporal tasks including video instance and panoptic segmentation, and 4D point cloud panoptic segmentation.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Honors and Awards -->
-        <section class="section reveal" id="awards">
-            <div class="section-heading">
-                <span class="section-index">04 / RECOGNITION</span>
-                <h2>Honors & awards<span class="hero-period">.</span></h2>
+        <!-- Honors & Awards -->
+        <section class="content-section reveal" id="awards">
+            <div class="section-header">
+                <h2 class="section-title">Honors and awards</h2>
             </div>
-            <div class="glass-card awards-grid">
+
+            <div class="awards-columns">
                 <div>
-                    <h3><i class="fas fa-university" aria-hidden="true"></i> Academic</h3>
-                    <ul class="awards-list">
-                        <li><strong>2025</strong> Best Poster Presentation Award · AVSTC</li>
-                        <li><strong>2024</strong> UGC Research Travel Grant · HKUST</li>
-                        <li><strong>2022–2024</strong> Postgraduate Scholarship (PGS) · HKUST</li>
-                        <li><strong>2022</strong> Merit Award for Highest Distinction</li>
-                        <li><strong>2022</strong> Third Prize · EURÉKA</li>
+                    <h3 class="awards-group-title">Academic recognition</h3>
+                    <ul class="awards-ledger">
+                        <li><span class="award-year">2026</span><span class="award-name"><strong>Top Reviewer</strong>, NeurIPS 2026</span></li>
+                        <li><span class="award-year">2025</span><span class="award-name"><strong>Best Poster Presentation Award</strong>, AVSTC</span></li>
+                        <li><span class="award-year">2024</span><span class="award-name"><strong>UGC Research Travel Grant</strong>, HKUST</span></li>
+                        <li><span class="award-year">2022–2024</span><span class="award-name"><strong>Postgraduate Scholarship (PGS)</strong>, HKUST</span></li>
+                        <li><span class="award-year">2022</span><span class="award-name"><strong>Merit Award for Highest Distinction</strong>, HCMUS</span></li>
+                        <li><span class="award-year">2022</span><span class="award-name"><strong>Third Prize</strong>, EURÉKA</span></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h3><i class="fas fa-trophy" aria-hidden="true"></i> Competitions &amp; Math</h3>
-                    <ul class="awards-list">
-                        <li><strong>2026</strong> 🥇 First Prize, Mobility · <a href="https://aabw.genaifund.ai/" target="_blank" rel="noopener noreferrer">GenAI Fund Agentic AI Build Week</a></li>
-                        <li><strong>2026</strong> 🥈 Second Prize · Vietnam AI Innovation Challenge (<a href="https://tangent.genation.ai/en" target="_blank" rel="noopener noreferrer">Tangent</a>)</li>
-                        <li><strong>2023 &amp; 2024</strong> 🥈 Runner-up · Maritime CV Workshop (WACV)</li>
-                        <li><strong>2021</strong> 🥇 First Prize · Ho Chi Minh AI Challenge</li>
-                        <li><strong>2020</strong> 🥇 First Prize · MediaEval Sports Video Classification</li>
-                        <li><strong>2017 &amp; 2018</strong> 🥉 Third Prize · Vietnamese Math Olympiad</li>
-                        <li><strong>2015 &amp; 2016</strong> 🥇 Gold Medal · April 30th Math Olympiad</li>
+                    <h3 class="awards-group-title">Competitions and mathematics</h3>
+                    <ul class="awards-ledger">
+                        <li><span class="award-year">2026</span><span class="award-name"><strong>First Prize, Mobility</strong>, <a href="https://aabw.genaifund.ai/" target="_blank" rel="noopener noreferrer">GenAI Fund Agentic AI Build Week</a></span></li>
+                        <li><span class="award-year">2026</span><span class="award-name"><strong>Second Prize</strong>, Vietnam AI Innovation Challenge (<a href="https://tangent.genation.ai/en" target="_blank" rel="noopener noreferrer">Tangent</a>)</span></li>
+                        <li><span class="award-year">2023, 2024</span><span class="award-name"><strong>Runner-up</strong>, Maritime CV Workshop (WACV)</span></li>
+                        <li><span class="award-year">2021</span><span class="award-name"><strong>First Prize</strong>, Ho Chi Minh AI Challenge</span></li>
+                        <li><span class="award-year">2020</span><span class="award-name"><strong>First Prize</strong>, MediaEval Sports Video Classification</span></li>
+                        <li><span class="award-year">2017, 2018</span><span class="award-name"><strong>Third Prize</strong>, Vietnamese Math Olympiad</span></li>
+                        <li><span class="award-year">2015, 2016</span><span class="award-name"><strong>Gold Medal</strong>, April 30th Math Olympiad</span></li>
                     </ul>
                 </div>
             </div>
@@ -424,54 +680,18 @@
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Hai Nguyen-Truong. Built with HTML, CSS & JS.</p>
+    <footer class="site-footer">
+        <p class="tabular">&copy; 2026 Hai Nguyen-Truong. Boston, MA.</p>
+        <div class="footer-links">
+            <a href="https://scholar.google.com/citations?user=D1ngwXoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a href="https://github.com/itruonghai" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/itruonghai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://drive.google.com/file/d/1Kis2ZPZ2gJV-ZrFErAb52bkWTOyRuCGZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
+            <a href="#contact" data-email-user="nguyentruonghai141" data-email-domain="gmail.com">Email</a>
+        </div>
     </footer>
 
-    <!-- Custom JS -->
-    <script src="js/app.js"></script>
-
-    <!-- Handle Drag-to-Scroll for Projects Grid -->
-    <script>
-        const slider = document.querySelector('.projects-grid');
-        let isDown = false;
-        let startX;
-        let scrollLeft;
-
-        slider.addEventListener('mousedown', (e) => {
-            isDown = true;
-            slider.classList.add('active');
-            startX = e.pageX - slider.offsetLeft;
-            scrollLeft = slider.scrollLeft;
-        });
-
-        slider.addEventListener('mouseleave', () => {
-            isDown = false;
-            slider.classList.remove('active');
-        });
-
-        slider.addEventListener('mouseup', () => {
-            isDown = false;
-            slider.classList.remove('active');
-        });
-
-        slider.addEventListener('mousemove', (e) => {
-            if (!isDown) return;
-            e.preventDefault();
-            const x = e.pageX - slider.offsetLeft;
-            // The scroll multiplier (e.g. 2) dictates how fast it scrolls relative to mouse movement
-            const walk = (x - startX) * 2;
-            slider.scrollLeft = scrollLeft - walk;
-        });
-
-        // Function for Carousel Buttons
-        function scrollCarousel(direction) {
-            const cardWidth = slider.querySelector('.paper-card').offsetWidth;
-            const gap = parseFloat(getComputedStyle(slider).gap) || 0;
-            const scrollAmount = (cardWidth + gap) * direction;
-            slider.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-        }
-    </script>
+    <script src="js/app.js?v=20261211"></script>
 </body>
 
 </html>

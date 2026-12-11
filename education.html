@@ -12,9 +12,9 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hai Nguyen-Truong | Education</title>
+    <title>Education | Hai Nguyen-Truong</title>
     <meta name="description" content="Education and academic background of Hai Nguyen-Truong">
-    <link rel="canonical" href="https://itruonghai.github.io/education.html">
+    <link rel="canonical" href="https://itruonghai.com/education.html">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -22,8 +22,8 @@
     <meta property="og:site_name" content="Hai Nguyen-Truong">
     <meta property="og:title" content="Education | Hai Nguyen-Truong">
     <meta property="og:description" content="PhD at Northeastern University, MPhil at HKUST, and BSc at the University of Science, VNU-HCM.">
-    <meta property="og:url" content="https://itruonghai.github.io/education.html">
-    <meta property="og:image" content="https://itruonghai.github.io/images/og-card.jpg">
+    <meta property="og:url" content="https://itruonghai.com/education.html">
+    <meta property="og:image" content="https://itruonghai.com/images/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
@@ -34,311 +34,130 @@
         })();
     </script>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-
-    <style>
-        .education-hero {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 360px;
-            gap: 2rem;
-            align-items: end;
-            margin: 2rem 0 3rem;
-            padding: 2.5rem;
-            border: 1px solid var(--border-soft);
-            border-radius: 8px;
-            background:
-                linear-gradient(135deg, rgba(14, 165, 233, 0.11), rgba(13, 148, 136, 0.08) 48%, rgba(245, 158, 11, 0.08)),
-                var(--surface-soft);
-            box-shadow: 0 30px 80px -62px var(--shadow-color);
-            overflow: hidden;
-            position: relative;
-            perspective: 1300px;
-            transform-style: preserve-3d;
-            --tilt-x: 0deg;
-            --tilt-y: 0deg;
-        }
-
-        .education-hero::before {
-            content: '';
-            position: absolute;
-            right: -10%;
-            bottom: -38%;
-            width: 58%;
-            height: 62%;
-            background-image:
-                linear-gradient(rgba(14, 165, 233, 0.12) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(13, 148, 136, 0.12) 1px, transparent 1px);
-            background-size: 24px 24px;
-            opacity: 0.7;
-            transform: rotateX(68deg) rotateZ(-16deg) translateZ(-40px);
-            transform-origin: center bottom;
-            pointer-events: none;
-        }
-
-        .education-hero-copy,
-        .education-summary {
-            position: relative;
-            z-index: 1;
-        }
-
-        .education-hero-copy {
-            transform: translateZ(34px);
-        }
-
-        .education-kicker {
-            color: var(--accent-teal);
-            font-family: var(--font-mono);
-            font-size: 0.82rem;
-            font-weight: 700;
-            letter-spacing: 0;
-            margin-bottom: 0.9rem;
-            text-transform: uppercase;
-        }
-
-        .education-hero h1 {
-            font-size: 4rem;
-            letter-spacing: 0;
-            margin-bottom: 1rem;
-        }
-
-        .education-hero p {
-            color: var(--text-secondary);
-            max-width: 640px;
-            font-size: 1.08rem;
-        }
-
-        .education-summary {
-            display: grid;
-            gap: 0.75rem;
-            transform:
-                rotateX(calc(8deg + var(--tilt-x)))
-                rotateY(calc(-13deg + var(--tilt-y)))
-                translateZ(56px);
-            transform-style: preserve-3d;
-            transition: transform 0.18s ease-out;
-        }
-
-        .education-summary-card {
-            padding: 1rem;
-            border: 1px solid var(--glass-border);
-            border-radius: 8px;
-            background: var(--surface-elevated);
-            backdrop-filter: blur(10px);
-            box-shadow:
-                0 20px 38px -32px var(--shadow-color),
-                inset 0 1px 0 var(--glare);
-            transform: translateZ(18px);
-        }
-
-        .education-summary-card:nth-child(2) {
-            transform: translateX(16px) translateZ(34px);
-        }
-
-        .education-summary-card:nth-child(3) {
-            transform: translateX(32px) translateZ(50px);
-        }
-
-        .education-summary-card strong {
-            display: block;
-            color: var(--text-primary);
-            font-size: 1rem;
-            margin-bottom: 0.15rem;
-        }
-
-        .education-summary-card span {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
-
-        @media (max-width: 900px) {
-            .education-hero {
-                grid-template-columns: 1fr;
-                padding: 2rem;
-            }
-
-            .education-hero h1 {
-                font-size: 3.25rem;
-            }
-
-            .education-summary {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-                transform: translateZ(32px);
-            }
-
-            .education-summary-card,
-            .education-summary-card:nth-child(2),
-            .education-summary-card:nth-child(3) {
-                transform: translateZ(18px);
-            }
-        }
-
-        @media (max-width: 640px) {
-            .education-hero {
-                padding: 1.35rem;
-            }
-
-            .education-hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .education-hero-copy,
-            .education-summary,
-            .education-summary-card,
-            .education-summary-card:nth-child(2),
-            .education-summary-card:nth-child(3) {
-                transform: none;
-            }
-
-            .education-summary {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="css/styles.css?v=20261211b">
 </head>
 
 <body>
 
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo text-gradient" style="display: flex; align-items: center; gap: 0.8rem;">
-                <img src="images/hai-avatar.webp" alt="Hai"
-                    style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover;"
-                    onerror="this.style.display='none'">
-                <span style="font-size: 1.1rem; text-transform: none; letter-spacing: 0;">Hai Nguyen-Truong</span>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="index.html" class="brand-mark">
+                <img src="images/hai-avatar.webp" alt="" class="brand-avatar" width="32" height="32">
+                <span>Hai Nguyen-Truong</span>
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html">About</a></li>
-                <li><a href="education.html" class="active">Education</a></li>
-                <li><a href="research.html">Research</a></li>
-            </ul>
-            <button class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
 
-    <main>
-        <div class="education-hero">
-            <div class="education-hero-copy">
-                <p class="education-kicker">Academic Path</p>
-                <h1 class="text-gradient">Education</h1>
-                <p>
-                    A research-focused path through computer vision, multimodal learning, and world models,
-                    from undergraduate and MPhil study to my PhD at Northeastern.
-                </p>
-            </div>
-            <div class="education-summary" aria-label="Education summary">
-                <div class="education-summary-card">
-                    <strong>Northeastern</strong>
-                    <span>PhD student · FarSight Lab</span>
-                </div>
-                <div class="education-summary-card">
-                    <strong>HKUST</strong>
-                    <span>MPhil in CSE</span>
-                </div>
-                <div class="education-summary-card">
-                    <strong>HCMUS</strong>
-                    <span>BSc with distinction</span>
+            <div class="nav-right">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="education.html" class="active">Education</a></li>
+                </ul>
+                <div class="nav-controls">
+                    <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch theme">
+                        <i class="fas fa-moon" aria-hidden="true"></i>
+                    </button>
+                    <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+                        <i class="fas fa-bars" aria-hidden="true"></i>
+                    </button>
                 </div>
             </div>
+        </nav>
+    </header>
+
+    <!-- Layered Architectural Stage Header -->
+    <section class="education-banner" aria-label="Education overview">
+        <div class="education-banner-bg" aria-hidden="true">
+            <img src="images/education-stage.webp" alt="" fetchpriority="high">
         </div>
+        <div class="education-banner-wash" aria-hidden="true"></div>
+        <div class="education-banner-inner">
+            <h1 class="subpage-title">Education</h1>
+            <p class="subpage-lead">
+                A research path through computer vision, multimodal learning, and world models across Ho Chi Minh City, Hong Kong, and Boston.
+            </p>
+        </div>
+    </section>
 
-        <section class="section reveal active" id="education" style="padding-top: 0;">
-            <div class="education-timeline">
+    <main class="page-main">
+        <section class="content-section no-border reveal" id="education">
+            <div class="edu-ledger">
 
-                <!-- Northeastern -->
-                <div class="timeline-item">
-                    <div class="timeline-logo">
-                        <img src="images/northeastern.png" alt="Northeastern Logo"
-                            style="max-height: 85%; max-width: 85%;">
+                <article class="edu-row">
+                    <div class="edu-logo-box">
+                        <img src="images/northeastern.png" alt="Northeastern University emblem" class="edu-logo edu-logo-neu">
                     </div>
-                    <div class="education-card">
-                        <div class="education-card-header">
-                            <div>
-                                <h3 class="school-name">Northeastern University</h3>
-                                <p class="degree-name">PhD in Computer Science</p>
-                            </div>
-                            <div class="date-badge"> 2026 - 2031 (expected)</div>
+                    <div class="edu-body">
+                        <div class="edu-header">
+                            <h2>Northeastern University</h2>
+                            <span class="edu-period">2026–2031 (expected)</span>
                         </div>
-                        <div class="education-card-body">
-                            <ul>
-                                <li><i class="fas fa-bolt text-teal"></i> Advised by Prof. Lorenzo Torresani</li>
-                                <li><i class="fas fa-bolt text-teal" aria-hidden="true"></i><span>Researching world models for planning and anticipation, and action understanding in egocentric and exocentric video at <a href="https://farsightlab.github.io/" target="_blank" rel="noopener noreferrer">FarSight Lab</a>.</span></li>
-                            </ul>
-                            <a href="https://www.northeastern.edu/" target="_blank" class="visit-btn">Visit Website</a>
-                        </div>
+                        <p class="edu-degree">PhD in Computer Science</p>
+                        <ul class="edu-list">
+                            <li>Advised by Prof. <a href="https://ltorresa.github.io/home.html" target="_blank" rel="noopener noreferrer">Lorenzo Torresani</a>.</li>
+                            <li>Researching world models for planning and anticipation, video reasoning, and interactive physical skill learning at <a href="https://farsightlab.github.io/" target="_blank" rel="noopener noreferrer">FarSight Lab</a>.</li>
+                        </ul>
+                        <a href="https://www.northeastern.edu/" target="_blank" rel="noopener noreferrer" class="pub-text-link">Visit Northeastern University</a>
                     </div>
-                </div>
+                </article>
 
-                <!-- HKUST -->
-                <div class="timeline-item">
-                    <div class="timeline-logo">
-                        <img src="images/hkust.png" alt="HKUST Logo">
+                <article class="edu-row">
+                    <div class="edu-logo-box">
+                        <img src="images/hkust.png" alt="HKUST emblem" class="edu-logo edu-logo-hkust">
                     </div>
-                    <div class="education-card">
-                        <div class="education-card-header">
-                            <div>
-                                <h3 class="school-name">Hong Kong University of Science and Technology</h3>
-                                <p class="degree-name">MPhil in Computer Science and Engineering</p>
-                            </div>
-                            <div class="date-badge">2022 - 2024</div>
+                    <div class="edu-body">
+                        <div class="edu-header">
+                            <h2>Hong Kong University of Science and Technology</h2>
+                            <span class="edu-period">2022–2024</span>
                         </div>
-                        <div class="education-card-body">
-                            <ul>
-                                <li><i class="fas fa-bolt text-teal"></i> Advised by Prof. Sai-Kit Yeung</li>
-                                <li><i class="fas fa-bolt text-teal"></i> Thesis: Vision-Aware Text Features in
-                                    Referring Expression Segmentation: From Object Understanding to Context
-                                    Understanding.</li>
-                                <li><i class="fas fa-bolt text-teal"></i> GPA: 3.8 (with 4.0 GPA in all advanced
-                                    Computer Vision/Machine Learning courses) </li>
-                            </ul>
-                            <a href="https://hkust.edu.hk/" target="_blank" class="visit-btn">Visit Website</a>
-                        </div>
+                        <p class="edu-degree">MPhil in Computer Science and Engineering</p>
+                        <ul class="edu-list">
+                            <li>Advised by Prof. <a href="https://saikit.org/" target="_blank" rel="noopener noreferrer">Sai-Kit Yeung</a>.</li>
+                            <li>Thesis: Vision-Aware Text Features in Referring Expression Segmentation: From Object Understanding to Context Understanding.</li>
+                            <li class="tabular">GPA: 3.8 (4.0 across all advanced Computer Vision and Machine Learning courses).</li>
+                        </ul>
+                        <a href="https://hkust.edu.hk/" target="_blank" rel="noopener noreferrer" class="pub-text-link">Visit HKUST</a>
                     </div>
-                </div>
+                </article>
 
-                <!-- HCMUS -->
-                <div class="timeline-item">
-                    <div class="timeline-logo">
-                        <img src="images/hcmus.png" alt="HCMUS Logo" style="max-height: 85%; max-width: 85%;">
+                <article class="edu-row">
+                    <div class="edu-logo-box">
+                        <img src="images/hcmus.png" alt="HCMUS emblem" class="edu-logo edu-logo-hcmus">
                     </div>
-                    <div class="education-card">
-                        <div class="education-card-header">
-                            <div>
-                                <h3 class="school-name">University of Science, Vietnam National University
-                                </h3>
-                                <p class="degree-name">BSc in Computer Science (Advanced Program)
-                                </p>
-                            </div>
-                            <div class="date-badge">2018 - 2022</div>
+                    <div class="edu-body">
+                        <div class="edu-header">
+                            <h2>University of Science, Vietnam National University</h2>
+                            <span class="edu-period">2018–2022</span>
                         </div>
-                        <div class="education-card-body">
-                            <ul>
-                                <li><i class="fas fa-bolt text-teal"></i> Advised by Prof. Minh-Triet Tran</li>
-                                <li><i class="fas fa-bolt text-teal"></i> Thesis title: 3D Segmentation for Medical
-                                    Analysis with Transformers</li>
-                                <li><i class="fas fa-bolt text-teal"></i> GPA: 3.93/4.0 (or 9.43/10)</li>
-                            </ul>
-                            <a href="https://hcmus.edu.vn/" target="_blank" class="visit-btn">Visit Website</a>
-                        </div>
+                        <p class="edu-degree">BSc in Computer Science (Advanced Program)</p>
+                        <ul class="edu-list">
+                            <li>Advised by Prof. Minh-Triet Tran.</li>
+                            <li>Thesis: 3D Segmentation for Medical Analysis with Transformers.</li>
+                            <li class="tabular">GPA: 3.93/4.0 (9.43/10), graduated with highest distinction.</li>
+                        </ul>
+                        <a href="https://hcmus.edu.vn/" target="_blank" rel="noopener noreferrer" class="pub-text-link">Visit VNU-HCM University of Science</a>
                     </div>
-                </div>
+                </article>
 
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Hai Nguyen-Truong. Built with HTML, CSS & JS.</p>
+    <footer class="site-footer">
+        <p class="tabular">&copy; 2026 Hai Nguyen-Truong. Boston, MA.</p>
+        <div class="footer-links">
+            <a href="https://scholar.google.com/citations?user=D1ngwXoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a href="https://github.com/itruonghai" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/itruonghai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://drive.google.com/file/d/1Kis2ZPZ2gJV-ZrFErAb52bkWTOyRuCGZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
+            <a href="#contact" data-email-user="nguyentruonghai141" data-email-domain="gmail.com">Email</a>
+        </div>
     </footer>
 
-    <script src="js/app.js"></script>
-
+    <script src="js/app.js?v=20261211"></script>
 </body>
 
 </html>
